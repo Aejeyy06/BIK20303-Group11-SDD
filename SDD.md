@@ -1,4 +1,4 @@
-**Group 11**
+**Group 11 SSD**
 
 **(Pseudocode)**
 
