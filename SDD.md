@@ -351,5 +351,4 @@ START generateMonthlyReport(month, year, format)
 &#x20;   RETURN report\_file
 
 END
-
-//kesian laa buat sorang....siau ~
+--------------------------------------------------------------------------------------------------------------------
